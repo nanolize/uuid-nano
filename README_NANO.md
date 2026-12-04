@@ -1,13 +1,13 @@
 # uuid-nano
 
-[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/)
+[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/)
 [![Upstream](https://img.shields.io/badge/upstream-google%2Fuuid%402d3c2a9c-050607?style=flat&labelColor=16181B)](https://github.com/google/uuid/tree/2d3c2a9cc518326daf99a383f07c4d3c44317e4d)
 [![Source Tokens](https://img.shields.io/badge/source_tokens-%E2%88%9262.0%25-76B900?style=flat&labelColor=050607)](#2-size--scope-breakdown)
 [![Behavior Checks](https://img.shields.io/badge/behavior_checks-53%2F53_pass-76B900?style=flat&labelColor=050607)](#3-verification--benchmarks)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-4C7614?style=flat&labelColor=050607)](LICENSE)
-[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/results/uuid/)
+[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/results/uuid/)
 
-A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`google/uuid`](https://github.com/google/uuid/tree/2d3c2a9cc518326daf99a383f07c4d3c44317e4d) at commit `2d3c2a9c` — **62.0% fewer source tokens** (**−63.2%** source & config), consolidating `16` Go source files into `6` while keeping all **15 / 15 capabilities** and passing all **53 / 53 frozen behavior checks** and **2 / 2 installation checks**.
+A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`google/uuid`](https://github.com/google/uuid/tree/2d3c2a9cc518326daf99a383f07c4d3c44317e4d) at commit `2d3c2a9c` — **62.0% fewer source tokens** (**−63.2%** source & config), consolidating `16` Go source files into `6` while keeping all **15 / 15 capabilities** and passing all **53 / 53 frozen behavior checks** and **2 / 2 installation checks**.
 
 > The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff 9ac18226 e8e95474` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
@@ -29,8 +29,9 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`g
 | **Installation Checks** | **2 / 2 passed** (`go build`, `go vet` / package import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
+| **Run Cost & Wall Time** | `$70.58` · `1h 23min` |
 | **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=all`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
-| **Interactive Demo** | [nanolize.github.io/nanolize-project-page/results/uuid/](https://nanolize.github.io/nanolize-project-page/results/uuid/) |
+| **Interactive Demo** | [nvlabs.github.io/nanolize/results/uuid/](https://nvlabs.github.io/nanolize/results/uuid/) |
 
 ---
 
@@ -57,10 +58,11 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **53 / 53 pass** | `769` test cases (`26` designed test files + `14` scenario files with `301` cases under `tests/nanolize_contracts/`) |
 | **Installation checks** | **2 / 2 pass** | Go module builds and compiles cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Run cost & wall time** | `$70.58` · `1h 23min` | End-to-end *nanolize* rewrite run |
 
 ### 3.2 Project-Page Demo Reference
 
-- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/uuid/](https://nanolize.github.io/nanolize-project-page/results/uuid/) verifies **6 / 6 byte-identical** outputs (name-based v3/v5/v8, multi-format parsing, refused inputs, seeded v4 & rand pool, v1/v6/v7, and text/binary/JSON/SQL marshaling) on the code of this repository against base commit `2d3c2a9c`, and times six Go benchmarks: five run at `0.98×`–`1.00×` of the original's speed, `Parse` at `0.64×` (`32.6` vs `20.8` ns).
+- The interactive project-page demo at [nvlabs.github.io/nanolize/results/uuid/](https://nvlabs.github.io/nanolize/results/uuid/) verifies **6 / 6 byte-identical** outputs (name-based v3/v5/v8, multi-format parsing, refused inputs, seeded v4 & rand pool, v1/v6/v7, and text/binary/JSON/SQL marshaling) on the code of this repository against base commit `2d3c2a9c`, and times six Go benchmarks: five run at `0.98×`–`1.00×` of the original's speed, `Parse` at `0.64×` (`32.6` vs `20.8` ns).
 
 ---
 
@@ -135,9 +137,9 @@ go test -v ./...
 
 ## 7. About *nanolize*, License & Citation
 
-[*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
+[*nanolize*](https://nvlabs.github.io/nanolize/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
 
-- **Project Page**: [nanolize.github.io/nanolize-project-page/](https://nanolize.github.io/nanolize-project-page/)
+- **Project Page**: [nvlabs.github.io/nanolize/](https://nvlabs.github.io/nanolize/)
 - **Documentation**: [ggeeyyi.github.io/nanolize-docs/](https://ggeeyyi.github.io/nanolize-docs/)
 - **Organization**: [github.com/nanolize](https://github.com/nanolize)
 
