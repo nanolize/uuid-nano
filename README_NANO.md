@@ -9,7 +9,7 @@
 
 A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`google/uuid`](https://github.com/google/uuid/tree/2d3c2a9cc518326daf99a383f07c4d3c44317e4d) at commit `2d3c2a9c` — **62.0% fewer source tokens** (**−63.2%** source & config), consolidating `16` Go source files into `6` while keeping all **15 / 15 capabilities** and passing all **53 / 53 frozen behavior checks** and **2 / 2 installation checks**.
 
-> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff HEAD~1 HEAD`.
+> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff 9ac18226 e8e95474` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
 ---
 
@@ -58,9 +58,9 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Installation checks** | **2 / 2 pass** | Go module builds and compiles cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
 
-### 3.2 Companion Demo Reference
+### 3.2 Project-Page Demo Reference
 
-- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/uuid/](https://nanolize.github.io/nanolize-project-page/results/uuid/) verifies **6 / 6 byte-identical** outputs (name-based v3/v5/v8, multi-format parsing, refused inputs, seeded v4 & rand pool, v1/v6/v7, and text/binary/JSON/SQL marshaling) and Go benchmarks (`0.99×`–`1.15×`) on the same base commit `2d3c2a9c`.
+- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/uuid/](https://nanolize.github.io/nanolize-project-page/results/uuid/) verifies **6 / 6 byte-identical** outputs (name-based v3/v5/v8, multi-format parsing, refused inputs, seeded v4 & rand pool, v1/v6/v7, and text/binary/JSON/SQL marshaling) on the code of this repository against base commit `2d3c2a9c`, and times six Go benchmarks: five run at `0.98×`–`1.00×` of the original's speed, `Parse` at `0.64×` (`32.6` vs `20.8` ns).
 
 ---
 
@@ -129,7 +129,7 @@ go test -v ./...
 - **Consolidated modules**: `16` source files were restructured into `6` (`uuid.go`, `encoding.go`, `generate.go`, `time.go`, `node_js.go`, `node_net.go`), cutting `52.2%` of source lines and `62.0%` of source tokens while preserving the full exported Go API.
 - **Non-functional repo files trimmed**: `.github/`, `CHANGELOG.md`, `CONTRIBUTING.md`, and `CONTRIBUTORS` were removed during nanolization.
 - **Preserved documentation**: Upstream [`README.md`](README.md) is kept at the repository root with a top notice linking here, and [`LICENSE`](LICENSE) is preserved verbatim.
-- **Inspecting exact changes**: Commit 1 (`HEAD~1`) is the unmodified upstream snapshot at `2d3c2a9c`; Commit 2 (`HEAD`) applies the nanolized rewrite and documentation.
+- **Inspecting exact changes**: Commit 1 (`9ac18226`) is the unmodified upstream snapshot at `2d3c2a9c`; Commit 2 (`e8e95474`) applies the nanolized rewrite and documentation. Later commits change this document only.
 
 ---
 
