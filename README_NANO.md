@@ -27,7 +27,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`google/uuid`](ht
 | **Kept Verbatim** | `0` source files (`0` tokens carried) |
 | **Behavior Checks** | **53 / 53 passed** (`769` test cases; `26` designed test files + `14` scenario files = `40` files under `tests/nanolize_contracts/`) |
 | **Installation Checks** | **2 / 2 passed** (`go build`, `go vet` / package import) |
-| **Performance Criteria** | Not measured (`performance=off`) |
+| **Performance Criteria** | Not measured |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
 | **Rewrite cost and wall time** | `$70.58` · `1h 23min` |
 | **Interactive Demo** | [nvlabs.github.io/nanolize/results/uuid/](https://nvlabs.github.io/nanolize/results/uuid/) |
@@ -56,7 +56,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 |---|---|---|
 | **Frozen behavior checks** | **53 / 53 pass** | `769` test cases (`26` designed test files + `14` scenario files with `301` cases under `tests/nanolize_contracts/`) |
 | **Installation checks** | **2 / 2 pass** | Go module builds and compiles cleanly |
-| **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Performance criteria** | Not measured | The rewrite checks did not measure speed. |
 
 ### 3.2 Project-Page Demo Reference
 
@@ -70,7 +70,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 
 - **Run status**: `succeeded` (`0` recorded gaps; all `15 / 15` capabilities verified).
 - **Upstream skipped test**: `1` upstream test case skips itself by design on both original and nano trees.
-- **No performance checks**: Run executed with `performance=off`.
+- **Performance** — The verification suite did not measure performance.
 - **Advisory size target**: Met (`36.84%` retained vs 50% target).
 
 ---
