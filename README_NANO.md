@@ -29,8 +29,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`google/uuid`](ht
 | **Installation Checks** | **2 / 2 passed** (`go build`, `go vet` / package import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
-| **Run Cost & Wall Time** | `$70.58` · `1h 23min` |
-| **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=all`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
+| **Rewrite cost and wall time** | `$70.58` · `1h 23min` |
 | **Interactive Demo** | [nvlabs.github.io/nanolize/results/uuid/](https://nvlabs.github.io/nanolize/results/uuid/) |
 
 ---
@@ -58,7 +57,6 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **53 / 53 pass** | `769` test cases (`26` designed test files + `14` scenario files with `301` cases under `tests/nanolize_contracts/`) |
 | **Installation checks** | **2 / 2 pass** | Go module builds and compiles cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
-| **Run cost & wall time** | `$70.58` · `1h 23min` | End-to-end *nanolize* rewrite run |
 
 ### 3.2 Project-Page Demo Reference
 
